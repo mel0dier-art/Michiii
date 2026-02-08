@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>❤️</title>
+<style>
+body { margin:0; height:100vh; display:flex; justify-content:center; align-items:center; background:#fff0f3; font-family:Arial,sans-serif; }
+.heart { width:150px; height:150px; background:#ff4d6d; position:relative; transform:rotate(-45deg); animation:pulse 1.5s infinite; }
+.heart::before,.heart::after { content:""; width:150px; height:150px; background:#ff4d6d; border-radius:50%; position:absolute; }
+.heart::before { top:-75px; left:0; }
+.heart::after { left:75px; top:0; }
+@keyframes pulse { 0%{transform:rotate(-45deg) scale(1);} 50%{transform:rotate(-45deg) scale(1.1);} 100%{transform:rotate(-45deg) scale(1);} }
+.text { position:absolute; bottom:15%; font-size:20px; color:#444; }
+</style>
+</head>
+<body>
+<div class="heart"></div>
+<div class="text">Für dich ❤️</div>
+</body>
+</html>
